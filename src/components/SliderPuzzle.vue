@@ -29,15 +29,15 @@ import moment from "moment";
 // correct order of array of puzzle images
 // to be compared with user's ordered array of puzzle images
 const correctPuzzleArray = [
-  "slice_1.jpg",
-  "slice_2.jpg",
-  "slice_3.jpg",
-  "slice_4.jpg",
-  "slice_5.jpg",
-  "slice_6.jpg",
-  "slice_7.jpg",
-  "slice_8.jpg",
-  "slice_9.jpg",
+  "Headshot_piece_1.jpg",
+  "Headshot_piece_2.jpg",
+  "Headshot_piece_3.jpg",
+  "Headshot_piece_4.jpg",
+  "Headshot_piece_5.jpg",
+  "Headshot_piece_6.jpg",
+  "Headshot_piece_7.jpg",
+  "Headshot_piece_8.jpg",
+  "Headshot_piece_9.jpg",
 ];
 
 export default {
@@ -172,7 +172,7 @@ export default {
 <style scoped>
 .row {
   display: flex;
-  max-width: 35vw;
+  max-width: 20vw;
   flex-wrap: wrap;
   margin:auto;
   margin-bottom:60px;

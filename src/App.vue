@@ -1,6 +1,6 @@
 <template>
   <div id="app">
-    <h1>sumaya @Puzzle Game</h1>
+    <h1>frida Puzzle Game</h1>
     <PuzzlePage @puzzle-changed="($event) => (selectedPuzzleID = $event)" />
     <RecordsPage />
     <SliderPuzzle :puzzleId="selectedPuzzleID"/>
@@ -31,13 +31,13 @@ export default {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-align: center;
-  color: #720d7d;
+  color: #0d94b3;
   margin-top: 60px;
 }
 button {
   padding: 8px 10px;
   width: 125px;
-  background: rgba(196, 196, 10, 0.84);
+  background: rgba(24, 189, 27, 0.84);
   color: white;
   font-weight: bold;
   cursor: pointer;
